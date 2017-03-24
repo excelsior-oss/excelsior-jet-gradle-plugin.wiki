@@ -23,6 +23,7 @@ and are as difficult to reverse engineer as if they were written in C++.
   * [Optimizations](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Optimization-Settings)
   * [Target Executable](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Target-Executable-Settings)
   * [Application Apperarance](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Application-Appearance)
+  * [Raw Compiler Options](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Raw-Compiler-Options)
 
 **Packaging Settings:**
 
