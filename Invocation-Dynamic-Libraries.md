@@ -2,6 +2,7 @@
 
   * [Configuration](#configuration)
   * [Test Run](#test-run)
+  * [Profiling](#profiling)
 
 
 ## Configuration
@@ -11,7 +12,7 @@ you need to add the plugin dependency to the `buildscript` configuration of the 
 
 ```gradle
 buildscript {
-    def jetPluginVersion = '0.9.5'
+    def jetPluginVersion = '1.1.0'
     repositories {
         mavenCentral()
     }
@@ -43,3 +44,12 @@ See `samples/Invocation` in your Excelsior JET installation directory for detail
 To test an invocation dynamic library, you may set
 a "test" `mainClass` in the plugin configuration. The `main` method of that class
 should in turn call methods that are subject for usage from a non-JVM language.
+
+## Profiling
+
+To enable PGO for an invocation dynamic library, use the same `jetProfile` task.
+However, as a separate client application is likely needed to collect a representative execution profile,
+the plugin would only create a special profiling image at `build/jet/appToProfile`.
+That image contains the natively compiled library and any Excelsior JET Runtime files it requires.
+You would then need to run an application that would load that library and use it extensively.
+

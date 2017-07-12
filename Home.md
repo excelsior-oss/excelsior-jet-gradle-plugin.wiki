@@ -14,8 +14,10 @@ and are as difficult to reverse engineer as if they were written in C++.
   * [Build Process](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Build-Process)
 
       - [Test Run](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Build-Process#test-run)
+      - [Profiling](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Build-Process#profiling)
       - [Compilation](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Build-Process#compilation)
       - [Packaging](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Build-Process#packaging)
+      - [Running](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Build-Process#running)
 
 **Compilation Settings:**
 

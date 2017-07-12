@@ -39,8 +39,6 @@ that has the following configuration parameters:
 
 * `installerSplash = `*`installer-splash-screen-image`* - default is `<project.projectDir>/src/main/jetresources/installerSplash.bmp`
 
-**New in 0.9.5:**
-
 The following parameters are only available for Excelsior JET 11.3 and above:
 
 * `language = `*`setup-language`* - force the installer to display its messages in a particular language.
