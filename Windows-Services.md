@@ -51,7 +51,7 @@ of the `build.gradle` file, e.g.:
 
 ```gradle
 buildscript {
-    def jetPluginVersion = '1.1.0'
+    def jetPluginVersion = '1.1.2'
     repositories {
         mavenCentral()
     }
