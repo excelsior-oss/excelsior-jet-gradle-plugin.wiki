@@ -13,7 +13,7 @@ of your `build.gradle` file first:
 
 ```gradle
 buildscript {
-    ext.jetPluginVersion = '1.1.2'
+    ext.jetPluginVersion = '1.2.0'
     repositories {
         mavenCentral()
     }

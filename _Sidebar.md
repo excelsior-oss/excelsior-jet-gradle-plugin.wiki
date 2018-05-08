@@ -11,6 +11,7 @@
 
 **Compilation Settings:**
 
+  * [Incremental Compilation](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Incremental-Compilation)
   * [Dependency-Specific Settings](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Dependency-Specific-Settings)
   * [Optimizations](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Optimization-Settings)
   * [Target Executable](https://github.com/excelsior-oss/excelsior-jet-gradle-plugin/wiki/Target-Executable-Settings)

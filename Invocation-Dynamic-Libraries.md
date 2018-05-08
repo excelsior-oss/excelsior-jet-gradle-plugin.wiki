@@ -12,7 +12,7 @@ you need to add the plugin dependency to the `buildscript` configuration of the 
 
 ```gradle
 buildscript {
-    def jetPluginVersion = '1.1.2'
+    def jetPluginVersion = '1.2.0'
     repositories {
         mavenCentral()
     }
