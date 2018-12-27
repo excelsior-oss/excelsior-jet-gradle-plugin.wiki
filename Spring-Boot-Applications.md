@@ -32,7 +32,7 @@ To enable native compilation of your Spring Boot application, you need to add th
 
 ```gradle
 buildscript {
-    def jetPluginVersion = '1.3.0'
+    def jetPluginVersion = '1.3.1'
     repositories {
         mavenCentral()
     }

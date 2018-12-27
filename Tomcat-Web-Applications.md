@@ -38,7 +38,7 @@ To enable native compilation of your Tomcat Web application, you need to add the
 
 ```gradle
 buildscript {
-    def jetPluginVersion = '1.3.0'
+    def jetPluginVersion = '1.3.1'
     repositories {
         mavenCentral()
     }
